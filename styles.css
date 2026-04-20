@@ -14,7 +14,8 @@
     --dark-4:      #242424;
     --off-white:   #f5f0e8;
     --muted:       #888;
-    --text-light:  rgba(245, 240, 232, 0.75)
+    --text-light:  rgba(245, 240, 232, 0.75);
+   --font-display: 'Segoe UI';
     --font-body:   'Segoe UI';
     --ease:        cubic-bezier(0.4, 0, 0.2, 1);
     --transition:  0.35s var(--ease);
